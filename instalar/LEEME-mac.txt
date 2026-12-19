@@ -1,0 +1,38 @@
+POLYSPECTRAL — analizador de espectro multipista
+Instalación en macOS (Apple Silicon e Intel, macOS 11 o posterior)
+
+1. Descomprimí este paquete (si estás leyendo esto, ya lo hiciste).
+
+2. Abrí la aplicación Terminal (está en Aplicaciones > Utilidades).
+
+3. Escribí  bash  seguido de un espacio, arrastrá el archivo
+   Instalar-Polyspectral.command a la ventana de la Terminal y apretá Enter.
+
+   (Se usa la Terminal porque el instalador no está firmado por Apple:
+   si le hacés doble clic, macOS lo bloquea.)
+
+4. En Reaper: Preferencias > Plug-ins > VST > «Re-scan».
+   Polyspectral aparece como efecto VST3, CLAP y AU, en «Lautaro Martin Vieyra».
+
+Qué se instala
+  Polyspectral.vst3       ~/Library/Audio/Plug-Ins/VST3
+  Polyspectral.component  ~/Library/Audio/Plug-Ins/Components   (AU, para Logic y otros)
+  Polyspectral.clap       ~/Library/Audio/Plug-Ins/CLAP
+  Polyspectral.app        ~/Applications   (aplicación independiente)
+
+Para desinstalar, borrá esos cuatro archivos.
+
+Primeros pasos
+  - Insertá Polyspectral como efecto en cada pista que quieras ver. No cambia
+    el audio. Abrí cualquiera de ellas: la ventana muestra todas las pistas,
+    con su nombre y su color de Reaper.
+  - Usá siempre el mismo formato en todas las pistas (todas VST3, por ejemplo):
+    las instancias de formatos distintos no se ven entre sí.
+  - Clic en una pista de la lista: la pone en foco (curva rellena; las
+    colisiones se miden contra ella). Clic en el punto de color: la oculta.
+  - DEHARMONIZACIÓN > Cantidad baja los armónicos y deja las fundamentales,
+    con el nombre de cada nota sobre la pista en foco.
+  - Pasá el mouse por el gráfico para ver frecuencia, nota y el nivel de cada pista.
+
+Código fuente y versiones nuevas: https://github.com/ChaLau767/polyspectral
+Licencia: GNU AGPL 3.0. Podés usarlo, compartirlo y modificarlo libremente.

@@ -1,0 +1,37 @@
+POLYSPECTRAL — analizador de espectro multipista
+Instalación en Windows 10 y 11 (64 bits)
+
+1. Descomprimí este paquete en una carpeta (clic derecho > «Extraer todo»).
+   No lo ejecutes desde adentro del .zip.
+
+2. Hacé doble clic en Instalar-Polyspectral.bat y aceptá el pedido de permisos
+   de administrador.
+
+   Como Polyspectral no está firmado por Microsoft, puede aparecer el aviso
+   «Windows protegió su PC». Tocá «Más información» y después «Ejecutar de todas formas».
+
+3. En Reaper: Options > Preferences > Plug-ins > VST > «Re-scan».
+   Polyspectral aparece como efecto VST3 y CLAP, en «Lautaro Martin Vieyra».
+
+Qué se instala
+  Polyspectral.vst3   C:\Program Files\Common Files\VST3
+  Polyspectral.clap   C:\Program Files\Common Files\CLAP
+  Polyspectral.exe    %LOCALAPPDATA%\Programs\Polyspectral   (aplicación independiente,
+                      con acceso directo en el menú Inicio)
+
+Para desinstalar, borrá esos archivos y el acceso directo.
+
+Primeros pasos
+  - Insertá Polyspectral como efecto en cada pista que quieras ver. No cambia
+    el audio. Abrí cualquiera de ellas: la ventana muestra todas las pistas,
+    con su nombre y su color de Reaper.
+  - Usá siempre el mismo formato en todas las pistas (todas VST3, por ejemplo):
+    las instancias de formatos distintos no se ven entre sí.
+  - Clic en una pista de la lista: la pone en foco (curva rellena; las
+    colisiones se miden contra ella). Clic en el punto de color: la oculta.
+  - DEHARMONIZACIÓN > Cantidad baja los armónicos y deja las fundamentales,
+    con el nombre de cada nota sobre la pista en foco.
+  - Pasá el mouse por el gráfico para ver frecuencia, nota y el nivel de cada pista.
+
+Código fuente y versiones nuevas: https://github.com/ChaLau767/polyspectral
+Licencia: GNU AGPL 3.0. Podés usarlo, compartirlo y modificarlo libremente.
