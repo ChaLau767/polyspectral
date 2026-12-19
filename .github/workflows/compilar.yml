@@ -24,7 +24,7 @@ jobs:
       matrix:
         include:
           - nombre: macOS
-            os: macos-14
+            os: macos-15
             cmake_args: -DCMAKE_OSX_ARCHITECTURES=arm64;x86_64
             pluginval: pluginval_macOS.zip
           - nombre: Windows
@@ -81,7 +81,7 @@ jobs:
       - name: Validar el plugin con pluginval
         run: |
           curl -sSL -o pluginval.zip "https://github.com/Tracktion/pluginval/releases/latest/download/${{ matrix.pluginval }}"
-          unzip -q pluginval.zip
+          if [ "$RUNNER_OS" = "Windows" ]; then 7z x -y pluginval.zip > /dev/null; else unzip -q pluginval.zip; fi
           VST3="build/Polyspectral_artefacts/Release/VST3/Polyspectral.vst3"
           if [ "$RUNNER_OS" = "macOS" ]; then
             ./pluginval.app/Contents/MacOS/pluginval --strictness-level 7 --validate-in-process --validate "$VST3"
